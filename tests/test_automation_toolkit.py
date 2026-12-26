@@ -11,6 +11,165 @@ from automation_toolkit import (
     essential_phrase_pack, locale_format_plan,
     simulator_adapter_plan, run_simulated_adapter,
     hero_refinement_plan, recipe_refinement_queue,
+    release_readiness_report, dissemination_readiness_plan,
+    ai_feature_parity_plan,
+    recipe_depth_audit, translate_ui_string,
+    translation_coverage_report, translation_quality_check,
+    ControlPanelState, LocalStateStore, routine_due_plan,
+    audit_chain_append, optional_adapter_contract,
+    voice_interface_plan, installer_plan, supervised_pilot_plan,
+    signed_update_check, bone_conduction_audio_plan,
+    neural_interface_plan,
+    persistent_memory_v2_plan,
+    deep_research_v2_plan,
+    bone_conduction_v2_plan,
+    neural_interface_v2_plan,
+    smart_glasses_v2_plan,
+    haptic_wearable_v2_plan,
+    smart_cane_v2_plan,
+    smart_wheelchair_v2_plan,
+    assisted_prosthesis_v2_plan,
+    support_exoskeleton_v2_plan,
+    smart_hearing_aid_v2_plan,
+    eye_gaze_communication_v2_plan,
+    ai_screen_reader_v2_plan,
+    live_captions_multilingual_v2_plan,
+    humanoid_firefighter_support_v2_plan,
+    humanoid_paramedic_support_v2_plan,
+    plant_nursery_v2_plan,
+    hortifruti_store_v2_plan,
+    scene_description_v2_plan,
+    nursery_irrigation_v2_plan,
+    hortifruti_cold_chain_v2_plan,
+    greenhouse_climate_v2_plan,
+    street_market_feira_v2_plan,
+    wholesale_ceasa_v2_plan,
+    family_farming_v2_plan,
+    cooperative_farm_v2_plan,
+    small_agroindustry_v2_plan,
+    flying_vehicle_av_v2_plan,
+    air_ambulance_av_v2_plan,
+    air_taxi_vtol_v2_plan,
+    flying_cargo_av_v2_plan,
+    heavy_cargo_drone_v2_plan,
+    construction_lift_drone_v2_plan,
+    vertiport_operations_v2_plan,
+    urban_air_traffic_v2_plan,
+    heavy_drone_swarm_v2_plan,
+    humanitarian_cargo_drone_v2_plan,
+    wind_turbine_blade_lift_drone_v2_plan,
+    offshore_wind_maintenance_drone_v2_plan,
+    beekeeping_v2_plan,
+    fish_farming_v2_plan,
+    wind_blade_swarm_lift_v2_plan,
+    wind_farm_installation_v2_plan,
+    poultry_farming_v2_plan,
+    pig_farming_v2_plan,
+    farm_animal_care_robot_v2_plan,
+    farm_animal_care_humanoid_v2_plan,
+    dairy_farming_v2_plan,
+    robotic_milking_v2_plan,
+    cattle_horse_care_robot_v2_plan,
+    small_farm_animals_care_v2_plan,
+    accessible_home_v2_plan,
+    accessible_transport_v2_plan,
+    accessible_school_v2_plan,
+    accessible_work_v2_plan,
+    home_assistant_adapter_v2_plan,
+    mqtt_adapter_v2_plan,
+    ros2_adapter_v2_plan,
+    store_system_adapter_v2_plan,
+    calendar_email_adapter_v2_plan,
+    browser_computer_adapter_v2_plan,
+    automation_classroom_testing_v2_plan,
+    student_lab_feedback_v2_plan,
+    voice_vision_adapter_v2_plan,
+    on_device_model_adapter_v2_plan,
+    teacher_automation_lab_v2_plan,
+    classroom_assignment_v2_plan,
+    university_research_lab_v2_plan,
+    reproducible_benchmark_v2_plan,
+    manufacturer_sdk_v2_plan,
+    adapter_certification_v2_plan,
+    manufacturer_support_v2_plan,
+    device_recall_repair_v2_plan,
+    signed_installer_release_v2_plan,
+    app_store_release_v2_plan,
+    native_review_classroom_v2_plan,
+    safety_glossary_translation_v2_plan,
+    remote_hybrid_classroom_v2_plan,
+    low_resource_classroom_v2_plan,
+    ead_classroom_v2_plan,
+    ead_student_support_v2_plan,
+    accessible_classroom_student_v2_plan,
+    multilingual_classroom_v2_plan,
+    ead_live_class_v2_plan,
+    ead_offline_package_v2_plan,
+    ead_tutor_forum_v2_plan,
+    ead_portfolio_certificate_v2_plan,
+    hero_depth_audit_v2_plan,
+    experimental_recipe_promotion_v2_plan,
+    turkish_core_catalog_v2_plan,
+    vietnamese_core_catalog_v2_plan,
+    thai_core_catalog_v2_plan,
+    polish_core_catalog_v2_plan,
+    ukrainian_core_catalog_v2_plan,
+    dutch_core_catalog_v2_plan,
+    romanian_core_catalog_v2_plan,
+    greek_core_catalog_v2_plan,
+    czech_core_catalog_v2_plan,
+    swedish_core_catalog_v2_plan,
+    hungarian_core_catalog_v2_plan,
+    danish_core_catalog_v2_plan,
+    finnish_core_catalog_v2_plan,
+    norwegian_core_catalog_v2_plan,
+    bulgarian_core_catalog_v2_plan,
+    croatian_core_catalog_v2_plan,
+    serbian_core_catalog_v2_plan,
+    slovak_core_catalog_v2_plan,
+    slovenian_core_catalog_v2_plan,
+    lithuanian_core_catalog_v2_plan,
+    latvian_core_catalog_v2_plan,
+    estonian_core_catalog_v2_plan,
+    maltese_core_catalog_v2_plan,
+    hebrew_core_catalog_v2_plan,
+    amharic_core_catalog_v2_plan,
+    irish_core_catalog_v2_plan,
+    welsh_core_catalog_v2_plan,
+    basque_core_catalog_v2_plan,
+    catalan_core_catalog_v2_plan,
+    galician_core_catalog_v2_plan,
+    icelandic_core_catalog_v2_plan,
+    albanian_core_catalog_v2_plan,
+    gym_humanoid_attendant_v2_plan,
+    gym_robot_attendant_v2_plan,
+    gym_reception_checkin_v2_plan,
+    gym_equipment_maintenance_v2_plan,
+    gym_group_classes_v2_plan,
+    gym_personal_trainer_support_v2_plan,
+    gym_cleaning_hygiene_v2_plan,
+    gym_disabled_member_v2_plan,
+    gym_emergency_first_aid_v2_plan,
+    gym_locker_room_privacy_v2_plan,
+    macedonian_core_catalog_v2_plan,
+    persian_core_catalog_v2_plan,
+    classroom_manufacturer_pilot_v2_plan,
+    adapter_example_suite_v2_plan,
+    gym_kids_program_v2_plan,
+    gym_seniors_program_v2_plan,
+    swahili_core_catalog_v2_plan,
+    hausa_core_catalog_v2_plan,
+    yoruba_core_catalog_v2_plan,
+    igbo_core_catalog_v2_plan,
+    hero_example_suite_v2_plan,
+    partial_completion_roadmap_v2_plan,
+    partial_completion_gate_v2_plan,
+    document_translation_pipeline_v2_plan,
+    demo_translation_coverage_v2_plan,
+    publication_sync_checklist_v2_plan,
+    release_evidence_pack_v2_plan,
+    adversarial_recipe_tests_v2_plan,
+    sign_language_interpreter_v2_plan,
     plan_diff, approval_scope_check, rate_limit_plan,
     event_continuity_guard, data_contract_firewall,
     semantic_unit_guard,
@@ -561,6 +720,56 @@ from automation_toolkit import (
     icelandic_language_pack_v2_plan,
     albanian_language_pack_v2_plan,
     macedonian_language_pack_v2_plan,
+    hero_recipe_refinement_v2_plan,
+    essential_phrase_pack_v2_plan,
+    core_modularization_v2_plan,
+    optional_adapter_contract_v2_plan,
+    swahili_language_pack_v2_plan,
+    hausa_language_pack_v2_plan,
+    adversarial_recipe_tests_v2_plan,
+    clean_install_test_v2_plan,
+    native_review_workflow_v2_plan,
+    locale_data_quality_v2_plan,
+    real_user_feedback_triage_v2_plan,
+    first_user_onboarding_refinement_v2_plan,
+    dissemination_feedback_loop_v2_plan,
+    hero_demo_script_v2_plan,
+    accessibility_demo_audit_v2_plan,
+    cross_platform_install_matrix_v2_plan,
+    language_coverage_expansion_v2_plan,
+    sign_language_access_v2_plan,
+    contributor_good_first_issue_v2_plan,
+    maintainer_review_checklist_v2_plan,
+    full_translation_pipeline_v2_plan,
+    translation_glossary_guard_v2_plan,
+    french_core_catalog_v2_plan,
+    german_core_catalog_v2_plan,
+    italian_core_catalog_v2_plan,
+    arabic_core_catalog_v2_plan,
+    mandarin_core_catalog_v2_plan,
+    hindi_core_catalog_v2_plan,
+    control_panel_state_v2_plan,
+    local_persistence_v2_plan,
+    optional_real_adapter_v2_plan,
+    voice_interface_v2_plan,
+    installer_app_v2_plan,
+    supervised_pilot_v2_plan,
+    hero_completion_v2_plan,
+    production_security_v2_plan,
+    modularization_guard_v2_plan,
+    backup_restore_v2_plan,
+    device_permission_v2_plan,
+    real_feedback_loop_v2_plan,
+    computer_use_v2_plan,
+    vision_multimodal_v2_plan,
+    live_screen_voice_v2_plan,
+    media_generation_v2_plan,
+    yoruba_language_pack_v2_plan,
+    igbo_language_pack_v2_plan,
+    on_device_model_v2_plan,
+    robotics_vla_v2_plan,
+    world_model_simulation_v2_plan,
+    visual_workflow_builder_v2_plan,
     supermarket_expiry_check,
     hotel_housekeeping_order, robot_route_conflict_check,
     evidence_gate, impact_graph, reality_reconciliation,
@@ -4736,3 +4945,643 @@ class RefinementModulesTests(unittest.TestCase):
         self.assertTrue(plan["needs_domain_refinement"])
         self.assertTrue(any("native speakers" in item
                             for item in plan["phases"]["prepare"]))
+
+
+class TestHeroRecipeRefinement(unittest.TestCase):
+    def test_hero_recipe_refinement_v2_plan(self):
+        self.assertTrue(hero_recipe_refinement_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(essential_phrase_pack_v2_plan("GLOBAL")["ok"])
+    def test_quality_and_more_languages(self):
+        self.assertEqual(essential_phrase_pack("Russian")["code"], "ru")
+        self.assertEqual(essential_phrase_pack("ur")["direction"], "rtl")
+        self.assertTrue(essential_phrase_pack("Swahili")["ok"])
+        self.assertTrue(essential_phrase_pack("Macedonian")["ok"])
+        self.assertEqual(essential_phrase_pack("he")["direction"], "rtl")
+        report = release_readiness_report("3.195.0", 905, 426)
+        self.assertFalse(report["ready_to_announce"])
+        self.assertTrue(dissemination_readiness_plan("GLOBAL")["ok"])
+        audit = recipe_depth_audit([{"maturity": "preview", "risk": "R1"}])
+        self.assertEqual(audit["by_maturity"]["preview"], 1)
+    def test_translation_coverage(self):
+        self.assertTrue(translate_ui_string("start", "pt")["translated"])
+        fallback = translate_ui_string("start", "xx")
+        self.assertFalse(fallback["translated"])
+        report = translation_coverage_report()
+        self.assertEqual(report["language_count"], 53)
+        self.assertEqual(report["full_core_catalogs"], ["am", "ar", "bg", "bn", "ca", "cs", "cy", "da", "de", "el", "en", "es", "et", "eu", "fa", "fi", "fr", "ga", "gl", "ha", "he", "hi", "hr", "hu", "id", "ig", "is", "it", "ja", "ko", "lt", "lv", "mk", "mt", "nl", "no", "pl", "pt", "ro", "ru", "sk", "sl", "sq", "sr", "sv", "sw", "th", "tr", "uk", "ur", "vi", "yo", "zh"])
+        self.assertTrue(translation_quality_check("pt")["complete_core_catalog"])
+    def test_runtime_pieces(self):
+        panel = ControlPanelState("GLOBAL")
+        self.assertTrue(panel.set_mode("paused", "GLOBAL")["ok"])
+        self.assertEqual(routine_due_plan(
+            [{"time": "08:00", "enabled": True}], "08:00", "paused")["due"], [])
+        import tempfile
+        with tempfile.TemporaryDirectory() as folder:
+            store = LocalStateStore(folder)
+            self.assertTrue(store.save({"mode": "paused"})["ok"])
+            self.assertEqual(store.load()["state"]["mode"], "paused")
+        self.assertTrue(audit_chain_append([], {"event": "start"})["ok"])
+        self.assertTrue(optional_adapter_contract("mqtt", ["read_status"])["dry_run"])
+        self.assertTrue(voice_interface_plan("pt", consent=True)["ok"])
+        self.assertTrue(installer_plan("windows")["ok"])
+        self.assertTrue(supervised_pilot_plan("store", "GLOBAL")["ok"])
+        self.assertTrue(signed_update_check("1", "2", "abc", "abc")["ok"])
+        self.assertEqual(ai_feature_parity_plan()["counts"]["missing"], 6)
+        self.assertTrue(bone_conduction_audio_plan("GLOBAL", consent=True)["ok"])
+        self.assertFalse(neural_interface_plan("GLOBAL")["ok"])
+        self.assertTrue(neural_interface_plan(
+            "GLOBAL", consent=True, professional_supervision=True)["ok"])
+
+
+class TestCoreModularizationV2(unittest.TestCase):
+    def test_core_modularization_v2_plan(self):
+        self.assertTrue(core_modularization_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(optional_adapter_contract_v2_plan("GLOBAL")["ok"])
+
+
+class TestSwahiliLanguagePack(unittest.TestCase):
+    def test_swahili_language_pack_v2_plan(self):
+        self.assertTrue(swahili_language_pack_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(hausa_language_pack_v2_plan("GLOBAL")["ok"])
+
+
+class TestAdversarialRecipeTests(unittest.TestCase):
+    def test_adversarial_recipe_tests_v2_plan(self):
+        self.assertTrue(adversarial_recipe_tests_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(clean_install_test_v2_plan("GLOBAL")["ok"])
+
+
+class TestNativeReviewWorkflow(unittest.TestCase):
+    def test_native_review_workflow_v2_plan(self):
+        self.assertTrue(native_review_workflow_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(locale_data_quality_v2_plan("GLOBAL")["ok"])
+
+
+class TestRealUserFeedback(unittest.TestCase):
+    def test_real_user_feedback_triage_v2_plan(self):
+        self.assertTrue(real_user_feedback_triage_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(first_user_onboarding_refinement_v2_plan("GLOBAL")["ok"])
+
+
+class TestDisseminationFeedbackLoop(unittest.TestCase):
+    def test_dissemination_feedback_loop_v2_plan(self):
+        self.assertTrue(dissemination_feedback_loop_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(hero_demo_script_v2_plan("GLOBAL")["ok"])
+
+
+class TestAccessibilityDemoAudit(unittest.TestCase):
+    def test_accessibility_demo_audit_v2_plan(self):
+        self.assertTrue(accessibility_demo_audit_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(cross_platform_install_matrix_v2_plan("GLOBAL")["ok"])
+
+
+class TestLanguageCoverageExpansion(unittest.TestCase):
+    def test_language_coverage_expansion_v2_plan(self):
+        self.assertTrue(language_coverage_expansion_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(sign_language_access_v2_plan("GLOBAL")["ok"])
+
+
+class TestContributorGoodFirst(unittest.TestCase):
+    def test_contributor_good_first_issue_v2_plan(self):
+        self.assertTrue(contributor_good_first_issue_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(maintainer_review_checklist_v2_plan("GLOBAL")["ok"])
+
+
+class TestFullTranslationPipeline(unittest.TestCase):
+    def test_full_translation_pipeline_v2_plan(self):
+        self.assertTrue(full_translation_pipeline_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(translation_glossary_guard_v2_plan("GLOBAL")["ok"])
+
+
+class TestFrenchCoreCatalog(unittest.TestCase):
+    def test_french_core_catalog_v2_plan(self):
+        self.assertTrue(french_core_catalog_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(german_core_catalog_v2_plan("GLOBAL")["ok"])
+
+
+class TestItalianCoreCatalog(unittest.TestCase):
+    def test_italian_core_catalog_v2_plan(self):
+        self.assertTrue(italian_core_catalog_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(arabic_core_catalog_v2_plan("GLOBAL")["ok"])
+
+
+class TestMandarinCoreCatalog(unittest.TestCase):
+    def test_mandarin_core_catalog_v2_plan(self):
+        self.assertTrue(mandarin_core_catalog_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(hindi_core_catalog_v2_plan("GLOBAL")["ok"])
+
+
+class TestControlPanelState(unittest.TestCase):
+    def test_control_panel_state_v2_plan(self):
+        self.assertTrue(control_panel_state_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(local_persistence_v2_plan("GLOBAL")["ok"])
+
+
+class TestOptionalRealAdapter(unittest.TestCase):
+    def test_optional_real_adapter_v2_plan(self):
+        self.assertTrue(optional_real_adapter_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(voice_interface_v2_plan("GLOBAL")["ok"])
+
+
+class TestInstallerAppV2(unittest.TestCase):
+    def test_installer_app_v2_plan(self):
+        self.assertTrue(installer_app_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(supervised_pilot_v2_plan("GLOBAL")["ok"])
+
+
+class TestHeroCompletionV2(unittest.TestCase):
+    def test_hero_completion_v2_plan(self):
+        self.assertTrue(hero_completion_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(production_security_v2_plan("GLOBAL")["ok"])
+
+
+class TestModularizationGuardV2(unittest.TestCase):
+    def test_modularization_guard_v2_plan(self):
+        self.assertTrue(modularization_guard_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(backup_restore_v2_plan("GLOBAL")["ok"])
+
+
+class TestDevicePermissionV2(unittest.TestCase):
+    def test_device_permission_v2_plan(self):
+        self.assertTrue(device_permission_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(real_feedback_loop_v2_plan("GLOBAL")["ok"])
+
+
+class TestComputerUseV2(unittest.TestCase):
+    def test_computer_use_v2_plan(self):
+        self.assertTrue(computer_use_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(vision_multimodal_v2_plan("GLOBAL")["ok"])
+
+
+class TestLiveScreenVoice(unittest.TestCase):
+    def test_live_screen_voice_v2_plan(self):
+        self.assertTrue(live_screen_voice_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(media_generation_v2_plan("GLOBAL")["ok"])
+
+
+class TestYorubaLanguagePack(unittest.TestCase):
+    def test_yoruba_language_pack_v2_plan(self):
+        self.assertTrue(yoruba_language_pack_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(igbo_language_pack_v2_plan("GLOBAL")["ok"])
+
+
+class TestOnDeviceModel(unittest.TestCase):
+    def test_on_device_model_v2_plan(self):
+        self.assertTrue(on_device_model_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(robotics_vla_v2_plan("GLOBAL")["ok"])
+
+
+class TestWorldModelSimulation(unittest.TestCase):
+    def test_world_model_simulation_v2_plan(self):
+        self.assertTrue(world_model_simulation_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(visual_workflow_builder_v2_plan("GLOBAL")["ok"])
+
+
+class TestPersistentMemoryV2(unittest.TestCase):
+    def test_persistent_memory_v2_plan(self):
+        self.assertTrue(persistent_memory_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(deep_research_v2_plan("GLOBAL")["ok"])
+
+
+class TestBoneConductionV2(unittest.TestCase):
+    def test_bone_conduction_v2_plan(self):
+        self.assertTrue(bone_conduction_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(neural_interface_v2_plan("GLOBAL")["ok"])
+
+
+class TestSmartGlassesV2(unittest.TestCase):
+    def test_smart_glasses_v2_plan(self):
+        self.assertTrue(smart_glasses_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(haptic_wearable_v2_plan("GLOBAL")["ok"])
+
+
+class TestSmartCaneV2(unittest.TestCase):
+    def test_smart_cane_v2_plan(self):
+        self.assertTrue(smart_cane_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(smart_wheelchair_v2_plan("GLOBAL")["ok"])
+
+
+class TestAssistedProsthesisV2(unittest.TestCase):
+    def test_assisted_prosthesis_v2_plan(self):
+        self.assertTrue(assisted_prosthesis_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(support_exoskeleton_v2_plan("GLOBAL")["ok"])
+
+
+class TestSmartHearingAid(unittest.TestCase):
+    def test_smart_hearing_aid_v2_plan(self):
+        self.assertTrue(smart_hearing_aid_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(eye_gaze_communication_v2_plan("GLOBAL")["ok"])
+
+
+class TestAiScreenReader(unittest.TestCase):
+    def test_ai_screen_reader_v2_plan(self):
+        self.assertTrue(ai_screen_reader_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(live_captions_multilingual_v2_plan("GLOBAL")["ok"])
+
+
+class TestHumanoidFirefighterSupport(unittest.TestCase):
+    def test_humanoid_firefighter_support_v2_plan(self):
+        self.assertTrue(humanoid_firefighter_support_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(humanoid_paramedic_support_v2_plan("GLOBAL")["ok"])
+
+
+class TestPlantNurseryV2(unittest.TestCase):
+    def test_plant_nursery_v2_plan(self):
+        self.assertTrue(plant_nursery_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(hortifruti_store_v2_plan("GLOBAL")["ok"])
+
+
+class TestSceneDescriptionV2(unittest.TestCase):
+    def test_scene_description_v2_plan(self):
+        self.assertTrue(scene_description_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(sign_language_interpreter_v2_plan("GLOBAL")["ok"])
+
+
+class TestNurseryIrrigationV2(unittest.TestCase):
+    def test_nursery_irrigation_v2_plan(self):
+        self.assertTrue(nursery_irrigation_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(hortifruti_cold_chain_v2_plan("GLOBAL")["ok"])
+
+
+class TestGreenhouseClimateV2(unittest.TestCase):
+    def test_greenhouse_climate_v2_plan(self):
+        self.assertTrue(greenhouse_climate_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(street_market_feira_v2_plan("GLOBAL")["ok"])
+
+
+class TestWholesaleCeasaV2(unittest.TestCase):
+    def test_wholesale_ceasa_v2_plan(self):
+        self.assertTrue(wholesale_ceasa_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(family_farming_v2_plan("GLOBAL")["ok"])
+
+
+class TestCooperativeFarmV2(unittest.TestCase):
+    def test_cooperative_farm_v2_plan(self):
+        self.assertTrue(cooperative_farm_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(small_agroindustry_v2_plan("GLOBAL")["ok"])
+
+
+class TestFlyingVehicleAv(unittest.TestCase):
+    def test_flying_vehicle_av_v2_plan(self):
+        self.assertTrue(flying_vehicle_av_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(air_ambulance_av_v2_plan("GLOBAL")["ok"])
+
+
+class TestAirTaxiVtol(unittest.TestCase):
+    def test_air_taxi_vtol_v2_plan(self):
+        self.assertTrue(air_taxi_vtol_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(flying_cargo_av_v2_plan("GLOBAL")["ok"])
+
+
+class TestHeavyCargoDrone(unittest.TestCase):
+    def test_heavy_cargo_drone_v2_plan(self):
+        self.assertTrue(heavy_cargo_drone_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(construction_lift_drone_v2_plan("GLOBAL")["ok"])
+
+
+class TestVertiportOperationsV2(unittest.TestCase):
+    def test_vertiport_operations_v2_plan(self):
+        self.assertTrue(vertiport_operations_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(urban_air_traffic_v2_plan("GLOBAL")["ok"])
+
+
+class TestHeavyDroneSwarm(unittest.TestCase):
+    def test_heavy_drone_swarm_v2_plan(self):
+        self.assertTrue(heavy_drone_swarm_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(humanitarian_cargo_drone_v2_plan("GLOBAL")["ok"])
+
+
+class TestWindTurbineBlade(unittest.TestCase):
+    def test_wind_turbine_blade_lift_drone_v2_plan(self):
+        self.assertTrue(wind_turbine_blade_lift_drone_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(offshore_wind_maintenance_drone_v2_plan("GLOBAL")["ok"])
+
+
+class TestBeekeepingV2Plan(unittest.TestCase):
+    def test_beekeeping_v2_plan(self):
+        self.assertTrue(beekeeping_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(fish_farming_v2_plan("GLOBAL")["ok"])
+
+
+class TestWindBladeSwarm(unittest.TestCase):
+    def test_wind_blade_swarm_lift_v2_plan(self):
+        self.assertTrue(wind_blade_swarm_lift_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(wind_farm_installation_v2_plan("GLOBAL")["ok"])
+
+
+class TestPoultryFarmingV2(unittest.TestCase):
+    def test_poultry_farming_v2_plan(self):
+        self.assertTrue(poultry_farming_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(pig_farming_v2_plan("GLOBAL")["ok"])
+
+
+class TestFarmAnimalCare(unittest.TestCase):
+    def test_farm_animal_care_robot_v2_plan(self):
+        self.assertTrue(farm_animal_care_robot_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(farm_animal_care_humanoid_v2_plan("GLOBAL")["ok"])
+
+
+class TestDairyFarmingV2(unittest.TestCase):
+    def test_dairy_farming_v2_plan(self):
+        self.assertTrue(dairy_farming_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(robotic_milking_v2_plan("GLOBAL")["ok"])
+
+
+class TestCattleHorseCare(unittest.TestCase):
+    def test_cattle_horse_care_robot_v2_plan(self):
+        self.assertTrue(cattle_horse_care_robot_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(small_farm_animals_care_v2_plan("GLOBAL")["ok"])
+
+
+class TestAccessibleHomeV2(unittest.TestCase):
+    def test_accessible_home_v2_plan(self):
+        self.assertTrue(accessible_home_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(accessible_transport_v2_plan("GLOBAL")["ok"])
+
+
+class TestAccessibleSchoolV2(unittest.TestCase):
+    def test_accessible_school_v2_plan(self):
+        self.assertTrue(accessible_school_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(accessible_work_v2_plan("GLOBAL")["ok"])
+
+
+class TestHomeAssistantAdapter(unittest.TestCase):
+    def test_home_assistant_adapter_v2_plan(self):
+        self.assertTrue(home_assistant_adapter_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(mqtt_adapter_v2_plan("GLOBAL")["ok"])
+
+
+class TestRos2AdapterV2(unittest.TestCase):
+    def test_ros2_adapter_v2_plan(self):
+        self.assertTrue(ros2_adapter_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(store_system_adapter_v2_plan("GLOBAL")["ok"])
+
+
+class TestCalendarEmailAdapter(unittest.TestCase):
+    def test_calendar_email_adapter_v2_plan(self):
+        self.assertTrue(calendar_email_adapter_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(browser_computer_adapter_v2_plan("GLOBAL")["ok"])
+
+
+class TestAutomationClassroomTesting(unittest.TestCase):
+    def test_automation_classroom_testing_v2_plan(self):
+        self.assertTrue(automation_classroom_testing_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(student_lab_feedback_v2_plan("GLOBAL")["ok"])
+
+
+class TestVoiceVisionAdapter(unittest.TestCase):
+    def test_voice_vision_adapter_v2_plan(self):
+        self.assertTrue(voice_vision_adapter_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(on_device_model_adapter_v2_plan("GLOBAL")["ok"])
+
+
+class TestTeacherAutomationLab(unittest.TestCase):
+    def test_teacher_automation_lab_v2_plan(self):
+        self.assertTrue(teacher_automation_lab_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(classroom_assignment_v2_plan("GLOBAL")["ok"])
+
+
+class TestUniversityResearchLab(unittest.TestCase):
+    def test_university_research_lab_v2_plan(self):
+        self.assertTrue(university_research_lab_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(reproducible_benchmark_v2_plan("GLOBAL")["ok"])
+
+
+class TestManufacturerSdkV2(unittest.TestCase):
+    def test_manufacturer_sdk_v2_plan(self):
+        self.assertTrue(manufacturer_sdk_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(adapter_certification_v2_plan("GLOBAL")["ok"])
+
+
+class TestManufacturerSupportV2(unittest.TestCase):
+    def test_manufacturer_support_v2_plan(self):
+        self.assertTrue(manufacturer_support_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(device_recall_repair_v2_plan("GLOBAL")["ok"])
+
+
+class TestSignedInstallerRelease(unittest.TestCase):
+    def test_signed_installer_release_v2_plan(self):
+        self.assertTrue(signed_installer_release_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(app_store_release_v2_plan("GLOBAL")["ok"])
+
+
+class TestNativeReviewClassroom(unittest.TestCase):
+    def test_native_review_classroom_v2_plan(self):
+        self.assertTrue(native_review_classroom_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(safety_glossary_translation_v2_plan("GLOBAL")["ok"])
+
+
+class TestRemoteHybridClassroom(unittest.TestCase):
+    def test_remote_hybrid_classroom_v2_plan(self):
+        self.assertTrue(remote_hybrid_classroom_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(low_resource_classroom_v2_plan("GLOBAL")["ok"])
+
+
+class TestEadClassroomV2(unittest.TestCase):
+    def test_ead_classroom_v2_plan(self):
+        self.assertTrue(ead_classroom_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(ead_student_support_v2_plan("GLOBAL")["ok"])
+
+
+class TestAccessibleClassroomStudent(unittest.TestCase):
+    def test_accessible_classroom_student_v2_plan(self):
+        self.assertTrue(accessible_classroom_student_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(multilingual_classroom_v2_plan("GLOBAL")["ok"])
+
+
+class TestEadLiveClass(unittest.TestCase):
+    def test_ead_live_class_v2_plan(self):
+        self.assertTrue(ead_live_class_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(ead_offline_package_v2_plan("GLOBAL")["ok"])
+
+
+class TestEadTutorForum(unittest.TestCase):
+    def test_ead_tutor_forum_v2_plan(self):
+        self.assertTrue(ead_tutor_forum_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(ead_portfolio_certificate_v2_plan("GLOBAL")["ok"])
+
+
+class TestHeroDepthAudit(unittest.TestCase):
+    def test_hero_depth_audit_v2_plan(self):
+        self.assertTrue(hero_depth_audit_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(experimental_recipe_promotion_v2_plan("GLOBAL")["ok"])
+
+
+class TestTurkishCoreCatalog(unittest.TestCase):
+    def test_turkish_core_catalog_v2_plan(self):
+        self.assertTrue(turkish_core_catalog_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(vietnamese_core_catalog_v2_plan("GLOBAL")["ok"])
+
+
+class TestThaiCoreCatalog(unittest.TestCase):
+    def test_thai_core_catalog_v2_plan(self):
+        self.assertTrue(thai_core_catalog_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(polish_core_catalog_v2_plan("GLOBAL")["ok"])
+
+
+class TestUkrainianCoreCatalog(unittest.TestCase):
+    def test_ukrainian_core_catalog_v2_plan(self):
+        self.assertTrue(ukrainian_core_catalog_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(dutch_core_catalog_v2_plan("GLOBAL")["ok"])
+
+
+class TestRomanianCoreCatalog(unittest.TestCase):
+    def test_romanian_core_catalog_v2_plan(self):
+        self.assertTrue(romanian_core_catalog_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(greek_core_catalog_v2_plan("GLOBAL")["ok"])
+
+
+class TestCzechCoreCatalog(unittest.TestCase):
+    def test_czech_core_catalog_v2_plan(self):
+        self.assertTrue(czech_core_catalog_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(swedish_core_catalog_v2_plan("GLOBAL")["ok"])
+
+
+class TestHungarianCoreCatalog(unittest.TestCase):
+    def test_hungarian_core_catalog_v2_plan(self):
+        self.assertTrue(hungarian_core_catalog_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(danish_core_catalog_v2_plan("GLOBAL")["ok"])
+
+
+class TestFinnishCoreCatalog(unittest.TestCase):
+    def test_finnish_core_catalog_v2_plan(self):
+        self.assertTrue(finnish_core_catalog_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(norwegian_core_catalog_v2_plan("GLOBAL")["ok"])
+
+
+class TestBulgarianCoreCatalog(unittest.TestCase):
+    def test_bulgarian_core_catalog_v2_plan(self):
+        self.assertTrue(bulgarian_core_catalog_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(croatian_core_catalog_v2_plan("GLOBAL")["ok"])
+
+
+class TestSerbianCoreCatalog(unittest.TestCase):
+    def test_serbian_core_catalog_v2_plan(self):
+        self.assertTrue(serbian_core_catalog_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(slovak_core_catalog_v2_plan("GLOBAL")["ok"])
+
+
+class TestSlovenianCoreCatalog(unittest.TestCase):
+    def test_slovenian_core_catalog_v2_plan(self):
+        self.assertTrue(slovenian_core_catalog_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(lithuanian_core_catalog_v2_plan("GLOBAL")["ok"])
+
+
+class TestLatvianCoreCatalog(unittest.TestCase):
+    def test_latvian_core_catalog_v2_plan(self):
+        self.assertTrue(latvian_core_catalog_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(estonian_core_catalog_v2_plan("GLOBAL")["ok"])
+
+
+class TestMalteseCoreCatalog(unittest.TestCase):
+    def test_maltese_core_catalog_v2_plan(self):
+        self.assertTrue(maltese_core_catalog_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(hebrew_core_catalog_v2_plan("GLOBAL")["ok"])
+
+
+class TestAmharicCoreCatalog(unittest.TestCase):
+    def test_amharic_core_catalog_v2_plan(self):
+        self.assertTrue(amharic_core_catalog_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(irish_core_catalog_v2_plan("GLOBAL")["ok"])
+
+
+class TestWelshCoreCatalog(unittest.TestCase):
+    def test_welsh_core_catalog_v2_plan(self):
+        self.assertTrue(welsh_core_catalog_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(basque_core_catalog_v2_plan("GLOBAL")["ok"])
+
+
+class TestCatalanCoreCatalog(unittest.TestCase):
+    def test_catalan_core_catalog_v2_plan(self):
+        self.assertTrue(catalan_core_catalog_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(galician_core_catalog_v2_plan("GLOBAL")["ok"])
+
+
+class TestIcelandicCoreCatalog(unittest.TestCase):
+    def test_icelandic_core_catalog_v2_plan(self):
+        self.assertTrue(icelandic_core_catalog_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(albanian_core_catalog_v2_plan("GLOBAL")["ok"])
+
+
+class TestGymHumanoidAttendant(unittest.TestCase):
+    def test_gym_humanoid_attendant_v2_plan(self):
+        self.assertTrue(gym_humanoid_attendant_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(gym_robot_attendant_v2_plan("GLOBAL")["ok"])
+
+
+class TestGymReceptionCheckin(unittest.TestCase):
+    def test_gym_reception_checkin_v2_plan(self):
+        self.assertTrue(gym_reception_checkin_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(gym_equipment_maintenance_v2_plan("GLOBAL")["ok"])
+
+
+class TestGymGroupClasses(unittest.TestCase):
+    def test_gym_group_classes_v2_plan(self):
+        self.assertTrue(gym_group_classes_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(gym_personal_trainer_support_v2_plan("GLOBAL")["ok"])
+
+
+class TestGymCleaningHygiene(unittest.TestCase):
+    def test_gym_cleaning_hygiene_v2_plan(self):
+        self.assertTrue(gym_cleaning_hygiene_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(gym_disabled_member_v2_plan("GLOBAL")["ok"])
+
+
+class TestGymEmergencyFirst(unittest.TestCase):
+    def test_gym_emergency_first_aid_v2_plan(self):
+        self.assertTrue(gym_emergency_first_aid_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(gym_locker_room_privacy_v2_plan("GLOBAL")["ok"])
+
+
+class TestMacedonianCoreCatalog(unittest.TestCase):
+    def test_macedonian_core_catalog_v2_plan(self):
+        self.assertTrue(macedonian_core_catalog_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(persian_core_catalog_v2_plan("GLOBAL")["ok"])
+
+
+class TestClassroomManufacturerPilot(unittest.TestCase):
+    def test_classroom_manufacturer_pilot_v2_plan(self):
+        self.assertTrue(classroom_manufacturer_pilot_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(adapter_example_suite_v2_plan("GLOBAL")["ok"])
+
+
+class TestGymKidsProgram(unittest.TestCase):
+    def test_gym_kids_program_v2_plan(self):
+        self.assertTrue(gym_kids_program_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(gym_seniors_program_v2_plan("GLOBAL")["ok"])
+
+
+class TestSwahiliCoreCatalog(unittest.TestCase):
+    def test_swahili_core_catalog_v2_plan(self):
+        self.assertTrue(swahili_core_catalog_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(hausa_core_catalog_v2_plan("GLOBAL")["ok"])
+
+
+class TestYorubaCoreCatalog(unittest.TestCase):
+    def test_yoruba_core_catalog_v2_plan(self):
+        self.assertTrue(yoruba_core_catalog_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(igbo_core_catalog_v2_plan("GLOBAL")["ok"])
+
+
+class TestHeroExampleSuite(unittest.TestCase):
+    def test_hero_example_suite_v2_plan(self):
+        self.assertTrue(hero_example_suite_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(adversarial_recipe_tests_v2_plan("GLOBAL")["ok"])
+
+
+class TestPartialCompletionRoadmap(unittest.TestCase):
+    def test_partial_completion_roadmap_v2_plan(self):
+        self.assertTrue(partial_completion_roadmap_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(partial_completion_gate_v2_plan("GLOBAL")["ok"])
+
+
+class TestDocumentTranslationPipeline(unittest.TestCase):
+    def test_document_translation_pipeline_v2_plan(self):
+        self.assertTrue(document_translation_pipeline_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(demo_translation_coverage_v2_plan("GLOBAL")["ok"])
+
+
+class TestPublicationSyncChecklist(unittest.TestCase):
+    def test_publication_sync_checklist_v2_plan(self):
+        self.assertTrue(publication_sync_checklist_v2_plan("GLOBAL")["ok"])
+        self.assertTrue(release_evidence_pack_v2_plan("GLOBAL")["ok"])
