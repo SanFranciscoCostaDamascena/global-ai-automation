@@ -38,11 +38,59 @@
     <select id="place"><option>home</option><option>work</option><option>business</option><option>study</option></select>
     <label for="language">Language</label>
     <select id="language">
-      <option value="en">English</option><option value="pt">Português</option>
-      <option value="es">Español</option><option value="fr">Français</option>
-      <option value="de">Deutsch</option><option value="ar">العربية</option>
-      <option value="zh">中文</option><option value="hi">हिन्दी</option>
-      <option value="ja">日本語</option>
+      <option value="sq">Albanian</option>
+      <option value="am">Amharic</option>
+      <option value="ar">Arabic</option>
+      <option value="eu">Basque</option>
+      <option value="bn">Bengali</option>
+      <option value="bg">Bulgarian</option>
+      <option value="ca">Catalan</option>
+      <option value="hr">Croatian</option>
+      <option value="cs">Czech</option>
+      <option value="da">Danish</option>
+      <option value="nl">Dutch</option>
+      <option value="en">English</option>
+      <option value="et">Estonian</option>
+      <option value="fi">Finnish</option>
+      <option value="fr">French</option>
+      <option value="gl">Galician</option>
+      <option value="de">German</option>
+      <option value="el">Greek</option>
+      <option value="ha">Hausa</option>
+      <option value="he">Hebrew</option>
+      <option value="hi">Hindi</option>
+      <option value="hu">Hungarian</option>
+      <option value="is">Icelandic</option>
+      <option value="ig">Igbo</option>
+      <option value="id">Indonesian</option>
+      <option value="ga">Irish</option>
+      <option value="it">Italian</option>
+      <option value="ja">Japanese</option>
+      <option value="ko">Korean</option>
+      <option value="lv">Latvian</option>
+      <option value="lt">Lithuanian</option>
+      <option value="mk">Macedonian</option>
+      <option value="mt">Maltese</option>
+      <option value="zh">Mandarin Chinese</option>
+      <option value="no">Norwegian</option>
+      <option value="fa">Persian</option>
+      <option value="pl">Polish</option>
+      <option value="pt">Portuguese</option>
+      <option value="ro">Romanian</option>
+      <option value="ru">Russian</option>
+      <option value="sr">Serbian</option>
+      <option value="sk">Slovak</option>
+      <option value="sl">Slovenian</option>
+      <option value="es">Spanish</option>
+      <option value="sw">Swahili</option>
+      <option value="sv">Swedish</option>
+      <option value="th">Thai</option>
+      <option value="tr">Turkish</option>
+      <option value="uk">Ukrainian</option>
+      <option value="ur">Urdu</option>
+      <option value="vi">Vietnamese</option>
+      <option value="cy">Welsh</option>
+      <option value="yo">Yoruba</option>
     </select>
     <label for="country">Country</label><input id="country" value="Brazil">
     <label for="limits">Limits</label><input id="limits" value="No spending, sending or deleting without approval">
@@ -75,7 +123,7 @@
 
   <section class="card" aria-labelledby="phrase-title">
     <h2 id="phrase-title">4. Essential phrases</h2>
-    <p class="sub">Small phrase packs, marked for native-speaker review before safety-critical use. Local sign language is never invented.</p>
+    <p class="sub">Essential phrases in 53 languages, marked for native-speaker review before safety-critical use. Local sign language is never invented.</p>
     <button id="phraseBtn" type="button">Show phrases for selected language</button>
     <pre id="phraseOut" aria-live="polite"></pre>
   </section>
@@ -112,17 +160,7 @@
 <script>
 "use strict";
 const $=id=>document.getElementById(id);
-const PHRASES={
- en:{dir:"ltr",hello:"Hello",help:"I need help",stop:"Stop safely",responsible:"I called the responsible person"},
- pt:{dir:"ltr",hello:"Olá",help:"Preciso de ajuda",stop:"Parei com segurança",responsible:"Chamei a pessoa responsável"},
- es:{dir:"ltr",hello:"Hola",help:"Necesito ayuda",stop:"Me detuve de forma segura",responsible:"Llamé a la persona responsable"},
- fr:{dir:"ltr",hello:"Bonjour",help:"J’ai besoin d’aide",stop:"Je me suis arrêté en sécurité",responsible:"J’ai appelé la personne responsable"},
- de:{dir:"ltr",hello:"Hallo",help:"Ich brauche Hilfe",stop:"Ich habe sicher angehalten",responsible:"Ich habe die verantwortliche Person gerufen"},
- ar:{dir:"rtl",hello:"مرحبًا",help:"أحتاج إلى مساعدة",stop:"توقفت بأمان",responsible:"اتصلت بالشخص المسؤول"},
- zh:{dir:"ltr",hello:"你好",help:"我需要帮助",stop:"我已安全停止",responsible:"我已联系负责人"},
- hi:{dir:"ltr",hello:"नमस्ते",help:"मुझे मदद चाहिए",stop:"मैं सुरक्षित रूप से रुक गया हूँ",responsible:"मैंने जिम्मेदार व्यक्ति को बुलाया है"},
- ja:{dir:"ltr",hello:"こんにちは",help:"助けが必要です",stop:"安全に停止しました",responsible:"責任者に連絡しました"}
-};
+const PHRASES={"pt": {"dir": "ltr", "hello": "Olá", "help": "Preciso de ajuda", "stop": "Parei com segurança", "responsible": "Chamei a pessoa responsável"}, "en": {"dir": "ltr", "hello": "Hello", "help": "I need help", "stop": "I stopped safely", "responsible": "I called the responsible person"}, "es": {"dir": "ltr", "hello": "Hola", "help": "Necesito ayuda", "stop": "Me detuve de forma segura", "responsible": "Llamé a la persona responsable"}, "fr": {"dir": "ltr", "hello": "Bonjour", "help": "J’ai besoin d’aide", "stop": "Je me suis arrêté en sécurité", "responsible": "J’ai appelé la personne responsable"}, "de": {"dir": "ltr", "hello": "Hallo", "help": "Ich brauche Hilfe", "stop": "Ich habe sicher angehalten", "responsible": "Ich habe die verantwortliche Person gerufen"}, "it": {"dir": "ltr", "hello": "Ciao", "help": "Ho bisogno di aiuto", "stop": "Mi sono fermato in sicurezza", "responsible": "Ho chiamato la persona responsabile"}, "ar": {"dir": "rtl", "hello": "مرحبًا", "help": "أحتاج إلى مساعدة", "stop": "توقفت بأمان", "responsible": "اتصلت بالشخص المسؤول"}, "zh": {"dir": "ltr", "hello": "你好", "help": "我需要帮助", "stop": "我已安全停止", "responsible": "我已联系负责人"}, "hi": {"dir": "ltr", "hello": "नमस्ते", "help": "मुझे मदद चाहिए", "stop": "मैं सुरक्षित रूप से रुक गया हूँ", "responsible": "मैंने जिम्मेदार व्यक्ति को बुलाया है"}, "ja": {"dir": "ltr", "hello": "こんにちは", "help": "助けが必要です", "stop": "安全に停止しました", "responsible": "責任者に連絡しました"}, "ru": {"dir": "ltr", "hello": "Здравствуйте", "help": "Мне нужна помощь", "stop": "Я безопасно остановился", "responsible": "Я вызвал ответственного человека"}, "ko": {"dir": "ltr", "hello": "안녕하세요", "help": "도움이 필요합니다", "stop": "안전하게 멈췄습니다", "responsible": "담당자를 불렀습니다"}, "tr": {"dir": "ltr", "hello": "Merhaba", "help": "Yardıma ihtiyacım var", "stop": "Güvenli şekilde durdum", "responsible": "Sorumlu kişiyi çağırdım"}, "nl": {"dir": "ltr", "hello": "Hallo", "help": "Ik heb hulp nodig", "stop": "Ik ben veilig gestopt", "responsible": "Ik heb de verantwoordelijke persoon gebeld"}, "pl": {"dir": "ltr", "hello": "Dzień dobry", "help": "Potrzebuję pomocy", "stop": "Zatrzymałem się bezpiecznie", "responsible": "Wezwałem osobę odpowiedzialną"}, "uk": {"dir": "ltr", "hello": "Добрий день", "help": "Мені потрібна допомога", "stop": "Я безпечно зупинився", "responsible": "Я викликав відповідальну особу"}, "vi": {"dir": "ltr", "hello": "Xin chào", "help": "Tôi cần giúp đỡ", "stop": "Tôi đã dừng an toàn", "responsible": "Tôi đã gọi người phụ trách"}, "th": {"dir": "ltr", "hello": "สวัสดี", "help": "ฉันต้องการความช่วยเหลือ", "stop": "ฉันหยุดอย่างปลอดภัยแล้ว", "responsible": "ฉันเรียกผู้รับผิดชอบแล้ว"}, "id": {"dir": "ltr", "hello": "Halo", "help": "Saya butuh bantuan", "stop": "Saya berhenti dengan aman", "responsible": "Saya sudah memanggil penanggung jawab"}, "bn": {"dir": "ltr", "hello": "হ্যালো", "help": "আমার সাহায্য দরকার", "stop": "আমি নিরাপদে থেমেছি", "responsible": "আমি দায়িত্বপ্রাপ্ত ব্যক্তিকে ডেকেছি"}, "ur": {"dir": "rtl", "hello": "السلام علیکم", "help": "مجھے مدد چاہیے", "stop": "میں محفوظ طریقے سے رک گیا ہوں", "responsible": "میں نے ذمہ دار شخص کو بلا لیا ہے"}, "fa": {"dir": "rtl", "hello": "سلام", "help": "به کمک نیاز دارم", "stop": "با ایمنی متوقف شدم", "responsible": "شخص مسئول را صدا زدم"}, "sw": {"dir": "ltr", "hello": "Jambo", "help": "Nahitaji msaada", "stop": "Nimesimama kwa usalama", "responsible": "Nimemwita mtu anayehusika"}, "ha": {"dir": "ltr", "hello": "Sannu", "help": "Ina bukatar taimako", "stop": "Na tsaya lafiya", "responsible": "Na kira mai alhaki"}, "yo": {"dir": "ltr", "hello": "Bawo ni", "help": "Mo nilo iranlowo", "stop": "Mo duro lailewu", "responsible": "Mo ti pe eni ti o ni ojuse"}, "ig": {"dir": "ltr", "hello": "Ndewo", "help": "Achọrọ m enyemaka", "stop": "Akụsịrị m n'enweghị nsogbu", "responsible": "Akpọrọ m onye ọrụ"}, "ro": {"dir": "ltr", "hello": "Salut", "help": "Am nevoie de ajutor", "stop": "M-am oprit în siguranță", "responsible": "Am chemat persoana responsabilă"}, "el": {"dir": "ltr", "hello": "Γεια σας", "help": "Χρειάζομαι βοήθεια", "stop": "Σταμάτησα με ασφάλεια", "responsible": "Κάλεσα το υπεύθυνο άτομο"}, "cs": {"dir": "ltr", "hello": "Dobrý den", "help": "Potřebuji pomoc", "stop": "Bezpečně jsem zastavil", "responsible": "Zavolal jsem odpovědnou osobu"}, "sv": {"dir": "ltr", "hello": "Hej", "help": "Jag behöver hjälp", "stop": "Jag har stannat säkert", "responsible": "Jag har kallat den ansvariga personen"}, "hu": {"dir": "ltr", "hello": "Szia", "help": "Segítségre van szükségem", "stop": "Biztonságosan megálltam", "responsible": "Hívtam a felelős személyt"}, "da": {"dir": "ltr", "hello": "Hej", "help": "Jeg har brug for hjælp", "stop": "Jeg er stoppet sikkert", "responsible": "Jeg har tilkaldt den ansvarlige person"}, "fi": {"dir": "ltr", "hello": "Hei", "help": "Tarvitsen apua", "stop": "Pysähdyin turvallisesti", "responsible": "Kutsuin vastuuhenkilön"}, "no": {"dir": "ltr", "hello": "Hei", "help": "Jeg trenger hjelp", "stop": "Jeg har stoppet trygt", "responsible": "Jeg har tilkalt den ansvarlige personen"}, "bg": {"dir": "ltr", "hello": "Здравейте", "help": "Имам нужда от помощ", "stop": "Спрях безопасно", "responsible": "Извиках отговорното лице"}, "hr": {"dir": "ltr", "hello": "Bok", "help": "Treba mi pomoć", "stop": "Sigurno sam se zaustavio", "responsible": "Pozvao sam odgovornu osobu"}, "sr": {"dir": "ltr", "hello": "Здраво", "help": "Треба ми помоћ", "stop": "Безбедно сам се зауставио", "responsible": "Позвао сам одговорну особу"}, "sk": {"dir": "ltr", "hello": "Dobrý deň", "help": "Potrebujem pomoc", "stop": "Bezpečne som zastavil", "responsible": "Zavolal som zodpovednú osobu"}, "sl": {"dir": "ltr", "hello": "Pozdravljeni", "help": "Potrebujem pomoč", "stop": "Varno sem se ustavil", "responsible": "Poklical sem odgovorno osebo"}, "lt": {"dir": "ltr", "hello": "Sveiki", "help": "Man reikia pagalbos", "stop": "Saugiai sustojau", "responsible": "Pakviečiau atsakingą asmenį"}, "lv": {"dir": "ltr", "hello": "Sveiki", "help": "Man vajadzīga palīdzība", "stop": "Es droši apstājos", "responsible": "Es izsaucu atbildīgo personu"}, "et": {"dir": "ltr", "hello": "Tere", "help": "Vajan abi", "stop": "Peatusin ohutult", "responsible": "Kutsusin vastutava isiku"}, "mt": {"dir": "ltr", "hello": "Bongu", "help": "Għandi bżonn għajnuna", "stop": "Waqaft b'mod sigur", "responsible": "Sejjaħt il-persuna responsabbli"}, "he": {"dir": "rtl", "hello": "שלום", "help": "אני צריך עזרה", "stop": "עצרתי בבטחה", "responsible": "קראתי לאדם האחראי"}, "am": {"dir": "ltr", "hello": "ሰላም", "help": "እርዳታ እፈልጋለሁ", "stop": "በሰላም ቆምቻለሁ", "responsible": "ኃላፊውን ሰው ጠርቻለሁ"}, "ga": {"dir": "ltr", "hello": "Dia duit", "help": "Teastaíonn cabhair uaim", "stop": "Stop mé go sábháilte", "responsible": "Ghlaoigh mé ar an duine freagrach"}, "cy": {"dir": "ltr", "hello": "Helo", "help": "Mae angen help arnaf", "stop": "Stopiais yn ddiogel", "responsible": "Galwais y person cyfrifol"}, "eu": {"dir": "ltr", "hello": "Kaixo", "help": "Laguntza behar dut", "stop": "Segurtasunez gelditu naiz", "responsible": "Arduradunari deitu diot"}, "ca": {"dir": "ltr", "hello": "Hola", "help": "Necessito ajuda", "stop": "M'he aturat amb seguretat", "responsible": "He trucat a la persona responsable"}, "gl": {"dir": "ltr", "hello": "Ola", "help": "Necesito axuda", "stop": "Parei con seguridade", "responsible": "Chamei á persoa responsable"}, "is": {"dir": "ltr", "hello": "Halló", "help": "Ég þarf hjálp", "stop": "Ég stöðvaði örugglega", "responsible": "Ég kallaði á ábyrga aðila"}, "sq": {"dir": "ltr", "hello": "Përshëndetje", "help": "Kam nevojë për ndihmë", "stop": "U ndala në siguri", "responsible": "Thirra personin përgjegjës"}, "mk": {"dir": "ltr", "hello": "Здраво", "help": "Ми треба помош", "stop": "Безбедно застанав", "responsible": "Го повикав одговорното лице"}};
 $("startBtn").addEventListener("click",()=>{
   $("startOut").textContent=
 `Simulation configured.
