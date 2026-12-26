@@ -1,5 +1,65 @@
 # Changelog
 
+## [3.298.0] - 2026-12-26
+- 1,130 recipes, 534 tests. Core UI catalogs complete in all 53
+  languages (native-speaker review pending), essential phrases in 53.
+- Gym humanoid/robot attendants and deepened gym coverage; classroom/EAD,
+  real-world manufacturer bridge, optional local memory/files/workflow/
+  connectors/schedules/multi-agent/evals/personalization/research/canvas.
+- Partial completion plan with evidence gates for heroes, document/demo
+  translation, real provider/manufacturer models, publication sync and
+  real feedback. Autonomous by exception; humans in control.
+
+## [3.223.0] - 2026-12-26
+- Bone-conduction open-ear audio plan and consented, professional-led
+  neural interface support plan with strict neural-data privacy.
+
+## [3.220.0] - 2026-12-26
+- Core UI catalog completed in Bengali and Urdu as well (11 full
+  catalogs), still marked for native-speaker review.
+
+## [3.215.0] - 2026-12-26
+- Current-AI feature parity map: memory, tools, computer use, browser,
+  voice, vision, media, research, RAG, code, schedules, connectors,
+  canvas, multi-agent, personalization, translation, evals, on-device
+  models, robotics VLA, world models, proactive alerts and workflow
+  builder, each marked partial or missing with a next step.
+
+## [3.210.0] - 2026-12-26
+- Runtime pieces: control panel state, atomic local persistence with
+  checksum, panel-aware routines, tamper-evident audit chain, optional
+  adapter contracts (dry-run default), consented voice interface,
+  installer plans, supervised pilot stages and signed-update checks.
+
+## [3.207.0] - 2026-12-26
+- Core UI catalog completed in Mandarin Chinese and Hindi as well
+  (9 full catalogs), still marked for native-speaker review.
+
+## [3.205.0] - 2026-12-26
+- Core UI catalog completed in Italian and Arabic as well (7 full
+  catalogs), still marked for native-speaker review.
+
+## [3.203.0] - 2026-12-26
+- Core UI catalog completed in French and German as well (5 full
+  catalogs), still marked for native-speaker review.
+
+## [3.200.0] - 2026-12-26
+- Translation system: core UI catalog complete in English, Portuguese
+  and Spanish; essential phrases in 53 languages in code and demo;
+  exact coverage/quality reports with fallback never counted as
+  translated; Portuguese and Spanish README editions.
+
+## [3.197.0] - 2026-12-26
+- Essential phrase packs expanded to 53 languages, covering every
+  language-pack recipe plus Portuguese, Yoruba and Igbo; every pack
+  remains marked for native-speaker review.
+
+## [3.195.0] - 2026-12-26
+- Dissemination readiness: essential phrase packs expanded to 26
+  languages (all marked for native-speaker review), plus evidence-based
+  release readiness, honest dissemination/feedback planning and recipe
+  depth audit helpers.
+
 ## [3.188.0] - 2026-12-26
 - Hero refinement: disability assistance and store attendant plans now
   use autonomous-by-exception with a responsible human on call, explicit

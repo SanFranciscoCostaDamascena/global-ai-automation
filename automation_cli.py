@@ -48,8 +48,8 @@ def build_parser() -> argparse.ArgumentParser:
     p = sub.add_parser(
         "start",
         help="configure autonomous-by-exception mode; prints the plan")
-    p.add_argument("--owner", required=True)
-    p.add_argument("--purpose", required=True)
+    p.add_argument("--owner", default="GLOBAL")
+    p.add_argument("--purpose", default="home")
     p.add_argument("--language", default="")
     p.add_argument("--country", default="")
     p.add_argument("--schedule", default="")

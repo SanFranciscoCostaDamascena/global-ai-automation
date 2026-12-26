@@ -8,7 +8,7 @@ prices, pages, content, files online) and in everyday real life (home,
 study, work, small business, routines, errands) — safely, with a human
 always in control.
 
-**Status:** early (3.188.0), built in the open. Anyone can add a
+**Status:** early (3.298.0; 1130 recipes, 534 tests), built in the open. Anyone can add a
 new automation as a *recipe* (see below) — contributions welcome from
 programmers everywhere: new recipes, translations, tests and ideas.
 
@@ -27,6 +27,19 @@ safety and automation layer: hundreds of small, tested building blocks
 called *recipes* that plan, check, remind, alert and supervise — while the
 human being always stays in command.
 
+
+## Try it in two minutes
+
+```bash
+pip install ai-automation-toolkit
+automation-toolkit start --owner "Your Name" --purpose home --language Portuguese --country Brazil
+```
+
+New here? Start with [TRY_IT.md](TRY_IT.md): installation, the five
+questions, green/yellow/red autonomy, honest maturity and the feedback
+that helps most.
+
+Translations: [Português](README.pt-BR.md) · [Español](README.es.md). Essential phrases cover 53 languages; coverage is reported honestly and native review remains required.
 
 ## Vision
 
@@ -93,6 +106,8 @@ Big and ambitious: one open safety-and-automation layer for every person, every 
 | `essential_phrase_pack` / `locale_format_plan` | Essential phrases, direction and locale checks; native review still required |
 | `simulator_adapter_plan` / `run_simulated_adapter` | Safe in-memory simulators for smart-home, MQTT, ROS 2, store and business boundaries |
 | `hero_refinement_plan` / `recipe_refinement_queue` | Evidence required to deepen heroes and prioritize experimental recipes |
+| `release_readiness_report` / `dissemination_readiness_plan` | Evidence-based release and honest public-feedback readiness |
+| `recipe_depth_audit` | Maturity/risk counts so depth work goes to heroes first |
 
 ## Add your own automation (open to everyone)
 
